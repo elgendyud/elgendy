@@ -69,11 +69,11 @@ function HeroSection() {
               Hey there,
             </h2>
             <h1 className="md:text-4xl text-4xl font-bold introduce">
-              It's Ashraf Elgendy.
+              It's Ashraf Sabry.
             </h1>
             <h2>IT Specialist | Fullstack developer </h2>
             <p className="mt-5 text-lg md:text-2xl text-slate-600 md:w-3/4 dark:text-slate-400">
-              Welcome to my Creative Corner! I'm Ashraf Elgendy, a passionate
+              Welcome to my Creative Corner! I'm Ashraf Sabry, a passionate
               Full-Stack Developer with Experince Crafting both Visually
               Stunning and user-friendly!
             </p>
